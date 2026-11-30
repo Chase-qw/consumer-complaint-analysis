@@ -1,0 +1,10 @@
+# DuckDB database files
+*.duckdb
+*.duckdb.wal
+
+# Raw data (too large for GitHub, and publicly available)
+*.csv
+exports/
+
+# Mac system files
+.DS_Store
