@@ -9,4 +9,4 @@ from complaints
 where EXTRACT(YEAR FROM "Date received") BETWEEN 2000 AND 2025
 group by Product, Company
 having COUNT(*) >= 500
-order by Product, complaints desc;
+order by Product, untimely_rate desc;
